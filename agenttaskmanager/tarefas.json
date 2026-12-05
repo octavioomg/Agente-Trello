@@ -1,0 +1,14 @@
+[
+    {
+        "nome": "Agente de IA",
+        "descricao": "Cria adiciona etapas automaticamente no trello.",
+        "data": "2026-12-05",
+        "status": "Em andamento"
+    },
+    {
+        "nome": "Estudar Google ADK",
+        "descricao": "Aprender a criar agentes inteligentes em Python com IA.",
+        "data": "2026-12-05",
+        "status": "Concluído"
+    }
+]
